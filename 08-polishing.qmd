@@ -686,9 +686,9 @@ m_labels = ["January", "February", "March", "April",
             "May", "June", "July", "August", "September",
             "October", "November", "December"]
 
-# The text layers mimic the old coord_radial(theta_labels=True,
-# r_axis_inside=True) behavior while avoiding the native radial-label
-# drawing bug in plotnine 0.16.0a12.
+# Native radial labels work with Matplotlib 3.11.1. We use text
+# layers here to preserve the label positions from the earlier
+# coord_radial(theta_labels=True, r_axis_inside=True) example.
 def keep_oob(x, limits):
     return x
 

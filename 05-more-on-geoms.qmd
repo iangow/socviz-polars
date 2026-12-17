@@ -369,11 +369,13 @@ y_label = "Winner's share of Electoral College Votes"
         adjust_text={
             "arrowprops": {"arrowstyle": "-", "color": "gray"},
             "min_arrow_len": 1,
-            "force_static": (0.01, 0.01),
-            "force_text": (0.01, 0.01),
+            "iter_lim": 150,  # Keep placement independent of rendering speed.
         }
     )
-    .scale_x_continuous(labels=lambda lst: [f"{v:.0%}" for v in lst])
+    .scale_x_continuous(
+        labels=lambda lst: [f"{v:.0%}" for v in lst],
+        expand=(0.08, 0, 0.10, 0),
+    )
     .scale_y_continuous(labels=lambda lst: [f"{v:.0%}" for v in lst])
     .labs(x=x_label, y=y_label, title=p_title, subtitle=p_subtitle)
 )
