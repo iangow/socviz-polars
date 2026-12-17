@@ -81,9 +81,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c0f9e757bd1bbe5faf3da83a888945c0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-91459808351f4a5e66f61f3cc0ad5ca1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-c0f9e757bd1bbe5faf3da83a888945c0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-43f13eccc0fe36941eafce5a7420f058.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-16f56fd93e88931b67506981fd74090d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-43f13eccc0fe36941eafce5a7420f058.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -448,7 +448,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <section id="use-pipes-to-summarize-data" class="level2" data-number="5.1">
 <h2 data-number="5.1" class="anchored" data-anchor-id="use-pipes-to-summarize-data"><span class="header-section-number">5.1</span> Use Pipes to Summarize Data</h2>
-<div id="1cd8794d" class="cell" data-execution_count="1">
+<div id="3d809ff7" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> polars <span class="im">as</span> pl</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> plotnine_polars <span class="im">as</span> p9</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> plotnine_polars <span class="im">import</span> aes, position_jitter</span>
@@ -463,7 +463,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>gss_sm <span class="op">=</span> load_data(<span class="st">"gss_sm"</span>)</span>
 <span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>religion_levels <span class="op">=</span> [<span class="st">"Protestant"</span>, <span class="st">"Catholic"</span>, <span class="st">"Jewish"</span>, <span class="st">"None"</span>, <span class="st">"Other"</span>, <span class="st">"NA"</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<div id="77905e5f" class="cell" data-execution_count="2">
+<div id="72b4a0b5" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>rel_by_region <span class="op">=</span> (</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>    gss_sm</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>    .with_columns(religion<span class="op">=</span>pl.col(<span class="st">"religion"</span>).fill_null(<span class="st">"NA"</span>))</span>
@@ -478,7 +478,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>    .sort(<span class="st">"bigregion"</span>, <span class="st">"religion"</span>)</span>
 <span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<div id="33b8e0cb" class="cell" data-execution_count="3">
+<div id="83fe7d02" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>rel_by_region</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display" data-execution_count="3">
 <div><style>
@@ -499,8 +499,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <th data-quarto-table-cell-role="th">pct</th>
 </tr>
 <tr class="even">
-<td>str</td>
-<td>str</td>
+<td>enum</td>
+<td>enum</td>
 <td>u32</td>
 <td>f64</td>
 <td>f64</td>
@@ -508,46 +508,60 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </thead>
 <tbody>
 <tr class="odd">
-<td>"Midwest"</td>
-<td>"Catholic"</td>
-<td>172</td>
-<td>0.247482</td>
-<td>25.0</td>
-</tr>
-<tr class="even">
-<td>"Midwest"</td>
-<td>"Jewish"</td>
-<td>3</td>
-<td>0.004317</td>
+<td>"Northeast"</td>
+<td>null</td>
+<td>1</td>
+<td>0.002049</td>
 <td>0.0</td>
 </tr>
+<tr class="even">
+<td>"Northeast"</td>
+<td>"Protestant"</td>
+<td>158</td>
+<td>0.32377</td>
+<td>32.0</td>
+</tr>
 <tr class="odd">
-<td>"Midwest"</td>
-<td>"NA"</td>
-<td>5</td>
-<td>0.007194</td>
-<td>1.0</td>
+<td>"Northeast"</td>
+<td>"Catholic"</td>
+<td>162</td>
+<td>0.331967</td>
+<td>33.0</td>
 </tr>
 <tr class="even">
-<td>"Midwest"</td>
+<td>"Northeast"</td>
+<td>"Jewish"</td>
+<td>27</td>
+<td>0.055328</td>
+<td>6.0</td>
+</tr>
+<tr class="odd">
+<td>"Northeast"</td>
 <td>"None"</td>
-<td>157</td>
-<td>0.225899</td>
+<td>112</td>
+<td>0.229508</td>
 <td>23.0</td>
 </tr>
-<tr class="odd">
-<td>"Midwest"</td>
-<td>"Other"</td>
-<td>33</td>
-<td>0.047482</td>
-<td>5.0</td>
-</tr>
 <tr class="even">
 <td>…</td>
 <td>…</td>
 <td>…</td>
 <td>…</td>
 <td>…</td>
+</tr>
+<tr class="odd">
+<td>"West"</td>
+<td>"Protestant"</td>
+<td>238</td>
+<td>0.376582</td>
+<td>38.0</td>
+</tr>
+<tr class="even">
+<td>"West"</td>
+<td>"Catholic"</td>
+<td>155</td>
+<td>0.245253</td>
+<td>25.0</td>
 </tr>
 <tr class="odd">
 <td>"West"</td>
@@ -558,38 +572,24 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 <tr class="even">
 <td>"West"</td>
-<td>"NA"</td>
-<td>1</td>
-<td>0.001582</td>
-<td>0.0</td>
-</tr>
-<tr class="odd">
-<td>"West"</td>
 <td>"None"</td>
 <td>180</td>
 <td>0.28481</td>
 <td>28.0</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>"West"</td>
 <td>"Other"</td>
 <td>48</td>
 <td>0.075949</td>
 <td>8.0</td>
 </tr>
-<tr class="odd">
-<td>"West"</td>
-<td>"Protestant"</td>
-<td>238</td>
-<td>0.376582</td>
-<td>38.0</td>
-</tr>
 </tbody>
 </table>
 </div>
 </div>
 </div>
-<div id="bfcd81dd" class="cell" data-execution_count="4">
+<div id="4f65ad4a" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>rel_by_region.group_by(<span class="st">"bigregion"</span>).agg(<span class="bu">sum</span><span class="op">=</span>pl.col(<span class="st">"pct"</span>).<span class="bu">sum</span>())</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display" data-execution_count="4">
 <div><style>
@@ -607,18 +607,18 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <th data-quarto-table-cell-role="th">sum</th>
 </tr>
 <tr class="even">
-<td>str</td>
+<td>enum</td>
 <td>f64</td>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>"Midwest"</td>
-<td>101.0</td>
-</tr>
-<tr class="even">
 <td>"Northeast"</td>
 <td>100.0</td>
+</tr>
+<tr class="even">
+<td>"Midwest"</td>
+<td>101.0</td>
 </tr>
 <tr class="odd">
 <td>"South"</td>
@@ -633,7 +633,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="874fa355" class="cell" data-execution_count="5">
+<div id="f006b5f0" class="cell" data-execution_count="5">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    rel_by_region</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"bigregion"</span>, y<span class="op">=</span><span class="st">"pct"</span>, fill<span class="op">=</span><span class="st">"religion"</span>))</span>
@@ -649,7 +649,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="c5452a8c" class="cell" data-execution_count="6">
+<div id="e22108e5" class="cell" data-execution_count="6">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>    rel_by_region</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(y<span class="op">=</span><span class="st">"pct"</span>, x<span class="op">=</span><span class="st">"religion"</span>, fill<span class="op">=</span><span class="st">"religion"</span>))</span>
@@ -671,7 +671,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="more-geoms" class="level2" data-number="5.2">
 <h2 data-number="5.2" class="anchored" data-anchor-id="more-geoms"><span class="header-section-number">5.2</span> More Geoms</h2>
-<div id="830c5a70" class="cell" data-execution_count="7">
+<div id="11bc16e9" class="cell" data-execution_count="7">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>organdata <span class="op">=</span> load_data(<span class="st">"organdata"</span>)</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>country_order <span class="op">=</span> (</span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>    organdata</span>
@@ -685,7 +685,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>    pl.col(<span class="st">"country"</span>).cast(pl.Enum(country_order))</span>
 <span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<div id="0a69e11c" class="cell" data-execution_count="8">
+<div id="02bdf446" class="cell" data-execution_count="8">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>organdata.select(pl.<span class="bu">all</span>().exclude(<span class="st">"pop"</span>)).sample(n<span class="op">=</span><span class="dv">10</span>, seed<span class="op">=</span><span class="dv">123</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display" data-execution_count="8">
 <div><style>
@@ -725,15 +725,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td>date</td>
 <td>f64</td>
 <td>f64</td>
+<td>i32</td>
+<td>i32</td>
 <td>f64</td>
 <td>f64</td>
 <td>f64</td>
 <td>f64</td>
-<td>f64</td>
-<td>f64</td>
-<td>f64</td>
-<td>f64</td>
-<td>f64</td>
+<td>i32</td>
+<td>i32</td>
+<td>i32</td>
 <td>f64</td>
 <td>str</td>
 <td>str</td>
@@ -749,15 +749,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td>1997-01-01</td>
 <td>14.4</td>
 <td>37.589694</td>
-<td>23753.0</td>
-<td>22541.0</td>
+<td>23753</td>
+<td>22541</td>
 <td>1936.0</td>
 <td>1878.0</td>
 <td>5.5</td>
 <td>74.498751</td>
-<td>563.0</td>
-<td>13.0</td>
-<td>282.0</td>
+<td>563</td>
+<td>13</td>
+<td>282</td>
 <td>0.704631</td>
 <td>"SocDem"</td>
 <td>"In"</td>
@@ -771,15 +771,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td>2000-01-01</td>
 <td>10.9</td>
 <td>1.971731</td>
-<td>26574.0</td>
-<td>25099.0</td>
+<td>26574</td>
+<td>25099</td>
 <td>2243.0</td>
 <td>2119.0</td>
 <td>7.2</td>
 <td>65.374211</td>
-<td>555.0</td>
-<td>10.0</td>
-<td>352.0</td>
+<td>555</td>
+<td>10</td>
+<td>352</td>
 <td>0.676285</td>
 <td>"SocDem"</td>
 <td>"Out"</td>
@@ -794,7 +794,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td>null</td>
 <td>null</td>
 <td>null</td>
-<td>28983.0</td>
+<td>28983</td>
 <td>2831.0</td>
 <td>2643.0</td>
 <td>null</td>
@@ -815,15 +815,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td>1999-01-01</td>
 <td>13.7</td>
 <td>19.129887</td>
-<td>23729.0</td>
-<td>23291.0</td>
+<td>23729</td>
+<td>23291</td>
 <td>1853.0</td>
 <td>1800.0</td>
 <td>5.6</td>
 <td>115.064358</td>
-<td>627.0</td>
-<td>11.0</td>
-<td>343.0</td>
+<td>627</td>
+<td>11</td>
+<td>343</td>
 <td>0.451029</td>
 <td>"Corporatist"</td>
 <td>"In"</td>
@@ -838,7 +838,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td>null</td>
 <td>null</td>
 <td>null</td>
-<td>28168.0</td>
+<td>28168</td>
 <td>2754.0</td>
 <td>2629.0</td>
 <td>null</td>
@@ -859,15 +859,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td>null</td>
 <td>null</td>
 <td>36.002889</td>
-<td>17707.0</td>
-<td>16580.0</td>
+<td>17707</td>
+<td>16580</td>
 <td>1419.0</td>
 <td>1320.0</td>
 <td>5.4</td>
 <td>92.027822</td>
-<td>649.0</td>
-<td>9.0</td>
-<td>310.0</td>
+<td>649</td>
+<td>9</td>
+<td>310</td>
 <td>0.735688</td>
 <td>"SocDem"</td>
 <td>"In"</td>
@@ -881,15 +881,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td>2002-01-01</td>
 <td>33.7</td>
 <td>8.275658</td>
-<td>21592.0</td>
-<td>20864.0</td>
+<td>21592</td>
+<td>20864</td>
 <td>1646.0</td>
 <td>1567.0</td>
 <td>5.4</td>
 <td>127.692602</td>
-<td>416.0</td>
-<td>11.0</td>
-<td>345.0</td>
+<td>416</td>
+<td>11</td>
+<td>345</td>
 <td>0.668673</td>
 <td>null</td>
 <td>"Out"</td>
@@ -903,15 +903,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td>1995-01-01</td>
 <td>14.4</td>
 <td>23.879215</td>
-<td>19998.0</td>
-<td>18994.0</td>
+<td>19998</td>
+<td>18994</td>
 <td>1393.0</td>
 <td>1331.0</td>
 <td>5.8</td>
 <td>64.908198</td>
-<td>718.0</td>
-<td>10.0</td>
-<td>279.0</td>
+<td>718</td>
+<td>10</td>
+<td>279</td>
 <td>0.706836</td>
 <td>"Liberal"</td>
 <td>"In"</td>
@@ -925,15 +925,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td>1991-01-01</td>
 <td>17.89</td>
 <td>2.627258</td>
-<td>23443.0</td>
-<td>23038.0</td>
+<td>23443</td>
+<td>23038</td>
 <td>2957.0</td>
 <td>2738.0</td>
 <td>5.2</td>
 <td>164.075563</td>
-<td>457.0</td>
-<td>103.0</td>
-<td>565.0</td>
+<td>457</td>
+<td>103</td>
+<td>565</td>
 <td>1.083085</td>
 <td>"Liberal"</td>
 <td>"In"</td>
@@ -947,15 +947,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td>2002-01-01</td>
 <td>12.6</td>
 <td>38.885143</td>
-<td>28983.0</td>
-<td>28756.0</td>
+<td>28983</td>
+<td>28756</td>
 <td>2643.0</td>
 <td>2455.0</td>
 <td>5.5</td>
 <td>61.118336</td>
-<td>500.0</td>
-<td>9.0</td>
-<td>258.0</td>
+<td>500</td>
+<td>9</td>
+<td>258</td>
 <td>0.681157</td>
 <td>"SocDem"</td>
 <td>"In"</td>
@@ -969,7 +969,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="eedf12b2" class="cell" data-execution_count="9">
+<div id="d709b441" class="cell" data-execution_count="9">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>    organdata</span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"year"</span>, y<span class="op">=</span><span class="st">"donors"</span>))</span>
@@ -983,7 +983,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="43320e6a" class="cell" data-execution_count="10">
+<div id="fbeefacb" class="cell" data-execution_count="10">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>    organdata</span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"year"</span>, y<span class="op">=</span><span class="st">"donors"</span>))</span>
@@ -998,7 +998,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="b16f82f1" class="cell" data-execution_count="11">
+<div id="cc360a18" class="cell" data-execution_count="11">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>    organdata</span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"country"</span>, y<span class="op">=</span><span class="st">"donors"</span>))</span>
@@ -1013,7 +1013,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 <p>The R plot just flips the <code>aes()</code> arguments. This does not work with <code>plotnine</code>, but <code>.coord_flip()</code> does.</p>
-<div id="4a35d70a" class="cell" data-execution_count="12">
+<div id="43fc9246" class="cell" data-execution_count="12">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>    organdata</span>
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"country"</span>, y<span class="op">=</span><span class="st">"donors"</span>))</span>
@@ -1028,7 +1028,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="79d44d6a" class="cell" data-execution_count="13">
+<div id="f6236058" class="cell" data-execution_count="13">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>    organdata</span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>    .sort(<span class="st">"donors"</span>)</span>
@@ -1045,7 +1045,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="bfa03b67" class="cell" data-execution_count="14">
+<div id="ae35bffb" class="cell" data-execution_count="14">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>    organdata</span>
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(y<span class="op">=</span><span class="st">"donors"</span>, x<span class="op">=</span><span class="st">"country"</span>, fill<span class="op">=</span><span class="st">"world"</span>))</span>
@@ -1062,7 +1062,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="e4957e11" class="cell" data-execution_count="15">
+<div id="47ef63e5" class="cell" data-execution_count="15">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>    organdata</span>
 <span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"donors"</span>, y<span class="op">=</span><span class="st">"country"</span>, color<span class="op">=</span><span class="st">"world"</span>))</span>
@@ -1078,7 +1078,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="457d002b" class="cell" data-execution_count="16">
+<div id="eadc111f" class="cell" data-execution_count="16">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>    organdata</span>
 <span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"donors"</span>, y<span class="op">=</span><span class="st">"country"</span>, color<span class="op">=</span><span class="st">"world"</span>))</span>
@@ -1094,7 +1094,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="fe2833d1" class="cell" data-execution_count="17">
+<div id="d1b32c5e" class="cell" data-execution_count="17">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>    organdata</span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"donors"</span>, y<span class="op">=</span><span class="st">"country"</span>, color<span class="op">=</span><span class="st">"world"</span>))</span>
@@ -1113,7 +1113,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="grouped-summaries" class="level2" data-number="5.3">
 <h2 data-number="5.3" class="anchored" data-anchor-id="grouped-summaries"><span class="header-section-number">5.3</span> Grouped Summaries</h2>
-<div id="624ce93e" class="cell" data-execution_count="18">
+<div id="98108d6f" class="cell" data-execution_count="18">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>cols<span class="op">=</span>[<span class="st">"donors"</span>, <span class="st">"gdp"</span>, <span class="st">"health"</span>, <span class="st">"roads"</span>, <span class="st">"cerebvas"</span>]</span>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>by_country <span class="op">=</span> (</span>
@@ -1330,7 +1330,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="6cc8f120" class="cell" data-execution_count="19">
+<div id="a39cb645" class="cell" data-execution_count="19">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>    by_country</span>
 <span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(</span>
@@ -1350,7 +1350,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="855c3adf" class="cell" data-execution_count="20">
+<div id="3dd1a4da" class="cell" data-execution_count="20">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>    by_country</span>
 <span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"donors_mean"</span>, y<span class="op">=</span><span class="st">"country"</span>))</span>
@@ -1367,7 +1367,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 <p>Plotnine’s <code>geom_pointrange()</code> expects vertical ranges, so the horizontal version uses <code>geom_errorbarh()</code> plus points.</p>
-<div id="190b8821" class="cell" data-execution_count="21">
+<div id="0811be85" class="cell" data-execution_count="21">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>    by_country</span>
 <span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"donors_mean"</span>, y<span class="op">=</span><span class="st">"country"</span>))</span>
@@ -1391,7 +1391,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="label-outliers" class="level2" data-number="5.4">
 <h2 data-number="5.4" class="anchored" data-anchor-id="label-outliers"><span class="header-section-number">5.4</span> Label Outliers</h2>
 <p>Plotnine does not provide <code>geom_text_repel()</code> directly, but <code>geom_text()</code> can use the <code>adjustText</code> package via its <code>adjust_text</code> argument. This gives us a close approximation.</p>
-<div id="dd4d5646" class="cell" data-execution_count="22">
+<div id="efc4ecfc" class="cell" data-execution_count="22">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>    by_country</span>
 <span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"gdp_mean"</span>, y<span class="op">=</span><span class="st">"health_mean"</span>))</span>
@@ -1407,7 +1407,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="35c8945e" class="cell" data-execution_count="23">
+<div id="5dba9cf6" class="cell" data-execution_count="23">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>    by_country</span>
 <span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"gdp_mean"</span>, y<span class="op">=</span><span class="st">"health_mean"</span>))</span>
@@ -1428,7 +1428,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="85748d19" class="cell" data-execution_count="24">
+<div id="810b4e89" class="cell" data-execution_count="24">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>    by_country</span>
 <span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"roads_mean"</span>, y<span class="op">=</span><span class="st">"donors_mean"</span>))</span>
@@ -1444,7 +1444,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="0fec04ef" class="cell" data-execution_count="25">
+<div id="698c36cb" class="cell" data-execution_count="25">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>    by_country</span>
 <span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"roads_mean"</span>, y<span class="op">=</span><span class="st">"donors_mean"</span>))</span>
@@ -1462,7 +1462,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="22ed6fe6" class="cell" data-execution_count="26">
+<div id="838c13b8" class="cell" data-execution_count="26">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>    by_country</span>
 <span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"gdp_mean"</span>, y<span class="op">=</span><span class="st">"health_mean"</span>))</span>
@@ -1481,7 +1481,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="a049b34a" class="cell" data-execution_count="27">
+<div id="55a66dd7" class="cell" data-execution_count="27">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>    by_country</span>
 <span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"gdp_mean"</span>, y<span class="op">=</span><span class="st">"health_mean"</span>))</span>
@@ -1504,7 +1504,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="3d515bd4" class="cell" data-execution_count="28">
+<div id="956969f2" class="cell" data-execution_count="28">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb28"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a>my_organdata <span class="op">=</span> organdata.with_columns(</span>
 <span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a>    ind<span class="op">=</span>(</span>
 <span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a>        pl.col(<span class="st">"ccode"</span>).is_in([<span class="st">"Ita"</span>, <span class="st">"Spa"</span>]) <span class="op">&amp;</span></span>
@@ -1531,7 +1531,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="9f221512" class="cell" data-execution_count="29">
+<div id="0a6b6e89" class="cell" data-execution_count="29">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>elections_historic <span class="op">=</span> load_data(<span class="st">"elections_historic"</span>)</span>
 <span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a>p_title <span class="op">=</span> <span class="st">"Popular Vote and Electoral College Shares"</span></span>
@@ -1551,14 +1551,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb29-17"><a href="#cb29-17" aria-hidden="true" tabindex="-1"></a>        adjust_text<span class="op">=</span>{</span>
 <span id="cb29-18"><a href="#cb29-18" aria-hidden="true" tabindex="-1"></a>            <span class="st">"arrowprops"</span>: {<span class="st">"arrowstyle"</span>: <span class="st">"-"</span>, <span class="st">"color"</span>: <span class="st">"gray"</span>},</span>
 <span id="cb29-19"><a href="#cb29-19" aria-hidden="true" tabindex="-1"></a>            <span class="st">"min_arrow_len"</span>: <span class="dv">1</span>,</span>
-<span id="cb29-20"><a href="#cb29-20" aria-hidden="true" tabindex="-1"></a>            <span class="st">"force_static"</span>: (<span class="fl">0.01</span>, <span class="fl">0.01</span>),</span>
-<span id="cb29-21"><a href="#cb29-21" aria-hidden="true" tabindex="-1"></a>            <span class="st">"force_text"</span>: (<span class="fl">0.01</span>, <span class="fl">0.01</span>),</span>
-<span id="cb29-22"><a href="#cb29-22" aria-hidden="true" tabindex="-1"></a>        }</span>
-<span id="cb29-23"><a href="#cb29-23" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb29-24"><a href="#cb29-24" aria-hidden="true" tabindex="-1"></a>    .scale_x_continuous(labels<span class="op">=</span><span class="kw">lambda</span> lst: [<span class="ss">f"</span><span class="sc">{</span>v<span class="sc">:.0%}</span><span class="ss">"</span> <span class="cf">for</span> v <span class="kw">in</span> lst])</span>
-<span id="cb29-25"><a href="#cb29-25" aria-hidden="true" tabindex="-1"></a>    .scale_y_continuous(labels<span class="op">=</span><span class="kw">lambda</span> lst: [<span class="ss">f"</span><span class="sc">{</span>v<span class="sc">:.0%}</span><span class="ss">"</span> <span class="cf">for</span> v <span class="kw">in</span> lst])</span>
-<span id="cb29-26"><a href="#cb29-26" aria-hidden="true" tabindex="-1"></a>    .labs(x<span class="op">=</span>x_label, y<span class="op">=</span>y_label, title<span class="op">=</span>p_title, subtitle<span class="op">=</span>p_subtitle)</span>
-<span id="cb29-27"><a href="#cb29-27" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb29-20"><a href="#cb29-20" aria-hidden="true" tabindex="-1"></a>            <span class="st">"iter_lim"</span>: <span class="dv">150</span>,  <span class="co"># Keep placement independent of rendering speed.</span></span>
+<span id="cb29-21"><a href="#cb29-21" aria-hidden="true" tabindex="-1"></a>        }</span>
+<span id="cb29-22"><a href="#cb29-22" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb29-23"><a href="#cb29-23" aria-hidden="true" tabindex="-1"></a>    .scale_x_continuous(</span>
+<span id="cb29-24"><a href="#cb29-24" aria-hidden="true" tabindex="-1"></a>        labels<span class="op">=</span><span class="kw">lambda</span> lst: [<span class="ss">f"</span><span class="sc">{</span>v<span class="sc">:.0%}</span><span class="ss">"</span> <span class="cf">for</span> v <span class="kw">in</span> lst],</span>
+<span id="cb29-25"><a href="#cb29-25" aria-hidden="true" tabindex="-1"></a>        expand<span class="op">=</span>(<span class="fl">0.08</span>, <span class="dv">0</span>, <span class="fl">0.10</span>, <span class="dv">0</span>),</span>
+<span id="cb29-26"><a href="#cb29-26" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb29-27"><a href="#cb29-27" aria-hidden="true" tabindex="-1"></a>    .scale_y_continuous(labels<span class="op">=</span><span class="kw">lambda</span> lst: [<span class="ss">f"</span><span class="sc">{</span>v<span class="sc">:.0%}</span><span class="ss">"</span> <span class="cf">for</span> v <span class="kw">in</span> lst])</span>
+<span id="cb29-28"><a href="#cb29-28" aria-hidden="true" tabindex="-1"></a>    .labs(x<span class="op">=</span>x_label, y<span class="op">=</span>y_label, title<span class="op">=</span>p_title, subtitle<span class="op">=</span>p_subtitle)</span>
+<span id="cb29-29"><a href="#cb29-29" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display" data-execution_count="29">
 <div>
 <figure class="figure">
@@ -1571,7 +1573,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="add-annotations" class="level2" data-number="5.5">
 <h2 data-number="5.5" class="anchored" data-anchor-id="add-annotations"><span class="header-section-number">5.5</span> Add Annotations</h2>
 <p>The original R example also shows <code>I()</code> for placing annotations with relative coordinates inside the plotting area. There does not appear to be a direct <code>I()</code> equivalent for <code>annotate()</code> in plotnine, so these examples use data coordinates.</p>
-<div id="1efbd240" class="cell" data-execution_count="30">
+<div id="6ac751ba" class="cell" data-execution_count="30">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a>    organdata</span>
 <span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"roads"</span>, y<span class="op">=</span><span class="st">"donors"</span>))</span>
@@ -1594,7 +1596,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="9511d1dd" class="cell" data-execution_count="31">
+<div id="143af5e1" class="cell" data-execution_count="31">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a>    organdata</span>
 <span id="cb31-3"><a href="#cb31-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"roads"</span>, y<span class="op">=</span><span class="st">"donors"</span>))</span>
@@ -1629,7 +1631,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="understanding-scales-guides-and-themes" class="level2" data-number="5.6">
 <h2 data-number="5.6" class="anchored" data-anchor-id="understanding-scales-guides-and-themes"><span class="header-section-number">5.6</span> Understanding Scales, Guides, and Themes</h2>
-<div id="94f42f03" class="cell" data-execution_count="32">
+<div id="130a2f2d" class="cell" data-execution_count="32">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb32"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a>    organdata</span>
 <span id="cb32-3"><a href="#cb32-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"roads"</span>, y<span class="op">=</span><span class="st">"donors"</span>, color<span class="op">=</span><span class="st">"world"</span>))</span>
@@ -1643,7 +1645,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="59e5fabf" class="cell" data-execution_count="33">
+<div id="c6c560cf" class="cell" data-execution_count="33">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb33"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a>    organdata</span>
 <span id="cb33-3"><a href="#cb33-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"roads"</span>, y<span class="op">=</span><span class="st">"donors"</span>, color<span class="op">=</span><span class="st">"world"</span>))</span>
@@ -1662,7 +1664,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="973c435c" class="cell" data-execution_count="34">
+<div id="d48bc4d5" class="cell" data-execution_count="34">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb34"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb34-2"><a href="#cb34-2" aria-hidden="true" tabindex="-1"></a>    organdata</span>
 <span id="cb34-3"><a href="#cb34-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"roads"</span>, y<span class="op">=</span><span class="st">"donors"</span>, color<span class="op">=</span><span class="st">"world"</span>))</span>
@@ -1684,7 +1686,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<div id="b67bb035" class="cell" data-execution_count="35">
+<div id="374632b0" class="cell" data-execution_count="35">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb35"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb35-2"><a href="#cb35-2" aria-hidden="true" tabindex="-1"></a>    organdata</span>
 <span id="cb35-3"><a href="#cb35-3" aria-hidden="true" tabindex="-1"></a>    .ggplot(aes(x<span class="op">=</span><span class="st">"roads"</span>, y<span class="op">=</span><span class="st">"donors"</span>, color<span class="op">=</span><span class="st">"world"</span>))</span>
